@@ -1,4 +1,4 @@
-package net.mark.crosshairhealthindicator;
+package net.mark.hudsprintindicator;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;

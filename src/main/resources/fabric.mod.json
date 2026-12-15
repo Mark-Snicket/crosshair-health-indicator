@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "id": "crosshair-health-indicator",
+    "id": "hud-sprint-indicator",
     "version": "$version",
-    "name": "Crosshair Health Indicator",
-    "description": "Displays your health as a number underneath your crosshair",
+    "name": "HUD Sprint Indicator",
+    "description": "Show Sprint status on the HUD",
     "authors": [
         "Mark Snicket"
     ],
@@ -13,14 +13,14 @@
         "issues": "https://github.com/Mark-Snicket/crosshair-health-indicator/issues/"
     },
     "license": "MIT",
-    "icon": "assets/crosshair-health-indicator/icon.png",
+    "icon": "assets/hud-sprint-indicator/icon.png",
     "environment": "client",
     "entrypoints": {
         "client": [
-            "net.mark.crosshairhealthindicator.CrosshairHealthIndicatorClient"
+            "net.mark.hudsprintindicator.HUDSprintIndicatorClient"
         ],
         "modmenu": [
-            "net.mark.crosshairhealthindicator.ModMenuIntegration"
+            "net.mark.hudsprintindicator.ModMenuIntegration"
         ]
     },
     "depends": {

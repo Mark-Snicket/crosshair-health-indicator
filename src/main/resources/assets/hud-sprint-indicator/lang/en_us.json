@@ -1,0 +1,13 @@
+{
+    "text.autoconfig.hud-sprint-indicator.title": "HUD Sprint Indicator Options",
+
+    "text.autoconfig.hud-sprint-indicator.option.enableMod": "Enable the mod",
+    "text.autoconfig.hud-sprint-indicator.option.alwaysShow": "Show in all Gamemodes",
+    "text.autoconfig.hud-sprint-indicator.option.color": "Color of the display",
+    "text.autoconfig.hud-sprint-indicator.option.textWhenSprinting": "Text when Sprint is on",
+    "text.autoconfig.hud-sprint-indicator.option.textWhenNotSprinting": "Text when Sprint is off",
+
+    "text.autoconfig.hud-sprint-indicator.option.positionModification": "Change Position on Screen",
+    "text.autoconfig.hud-sprint-indicator.option.positionModification.offsetX": "Horizontal offset",
+    "text.autoconfig.hud-sprint-indicator.option.positionModification.offsetY": "Vertical offset"
+}
